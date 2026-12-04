@@ -35,9 +35,14 @@ function isGuidance(body,chapter){
  const t=String(body||'').trim();
  // Narrative instructions and hadith descriptions remain present as separate guidance,
  // never silently omitted or paraphrased.
+ if(chapter===25)return false;
  if([50,107,131,132].includes(chapter))return true;
  if(/^(?:عَنْ |عَنِ |عَن |كَانَ |كَانَتْ |قَالَ |قَالَتْ |مَنْ قَالَ |مَا مِنْ |إِذَا كَانَ |إِذَا دَخَلَ |إِذَا سَمِعَ)/.test(t))return true;
  return false;
+}
+function displayText(item){
+ if(item.chapter===25){const src=String(item.body||'');const marker='(اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ';const start=src.indexOf(marker);if(start>=0){const end=src.lastIndexOf(')');return src.slice(start+1,end>start?end:undefined)}}
+ return item.body;
 }
 function sectionEntries(id){
  if(id==='jawami')return jawami;
@@ -123,9 +128,10 @@ function renderReader(){
   const head=make('div','dua-top'),meta=make('div','meta');
   meta.append(make('span','dua-seq',arabicNumber(i+1)),make('span','dua-title',blockTitle(p)));
   head.append(meta,make('span','dua-tag',p.guidance?'إرشاد من المصدر':'ذكر مأثور'));
-  const text=make('p','dua-text',p.body);text.dir='rtl';text.style.fontSize=p.guidance?'':('calc(var(--prayer-size) * '+fontScale+')');
+  const text=make('p','dua-text',displayText(p));text.dir='rtl';text.style.fontSize=p.guidance?'':('calc(var(--prayer-size) * '+fontScale+')');
   const source=make('div','dua-reference');source.append(make('b','',p.jawami?'الهامش والتخريج: ':'المصدر والتخريج: '),document.createTextNode(p.jawami?(p.footnote||'من جوامع دعاء النبي ﷺ'):('حصن المسلم — '+p.reference)));
   card.append(head,text,source);
+  if(p.chapter===25){card.append(make('div','dua-footnote','طريقة الاستخارة الواردة في المصدر: يصلي ركعتين من غير الفريضة، ثم يدعو بهذا الدعاء ويسمّي حاجته.'))}
   if(p.jawami){card.append(make('div','dua-footnote','«من جوامع دعاء النبي ﷺ» • الصفحة '+arabicNumber(p.page)))}
   if(!p.guidance){
    const controls=make('div','dua-actions'),num=make('span','count-number',arabicNumber(getCount(p)));
