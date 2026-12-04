@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#143d35"><meta name="description" content="أذكاري: حصن المسلم من أذكار الكتاب والسنة؛ الأذكار اليومية وأذكار الصباح والمساء، وجوامع دعاء النبي ﷺ بنص واضح وتوثيق ومتابعة شخصية.">
+<meta name="application-name" content="أذكاري"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="أذكاري"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="./icons/favicon.svg"><link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="stylesheet" href="./styles-v4.css"><title>أذكاري | حصن المسلم وجوامع الدعاء</title>
+</head>
+<body>
+<a href="#main" class="skip">تجاوز إلى المحتوى</a>
+<header class="site-header">
+<div class="shell nav">
+<a class="brand" href="#home" aria-label="أذكاري الرئيسية"><span class="brand-symbol" aria-hidden="true">۞</span><span>أذكاري<small>من الكتاب والسنة</small></span></a>
+<nav class="nav-links" aria-label="التنقل الرئيسي"><a href="#home">الرئيسية</a><a href="#morning">الصباح</a><a href="#evening">المساء</a><a href="#jawami">جوامع الدعاء</a></nav>
+<div class="nav-actions"><button class="install-button" id="install-app" type="button"><span aria-hidden="true">↓</span> تثبيت التطبيق</button><button class="menu-toggle" id="menu-toggle" aria-label="فتح قائمة الأقسام" aria-expanded="false">☰</button></div>
+</div></header>
+<main id="main">
+<section class="hero" id="hero">
+<div class="shell hero-inner">
+<div class="hero-copy">
+<span class="kicker"><i></i> حصن المسلم • من أذكار الكتاب والسنة</span>
+<h1>اذكرِ اللهَ،<span> يطمئنَّ قلبُك.</span></h1>
+<p>رفيقك اليومي للأذكار والأدعية المأثورة. نصوص عربية واضحة، أبواب مرتبة كما وردت في المصدر، وقراءة ميسّرة في كل وقت.</p>
+<div class="hero-actions"><button class="action-main" data-open="morning">ابدأ بأذكار الصباح <span>←</span></button><button class="action-ghost" data-open="evening">أذكار المساء</button></div>
+<div class="hero-stats"><span><b>١٣٣</b> بابًا من حصن المسلم</span><span><b>٥٠</b> دعاءً جامعًا</span><span>قراءة دون اتصال</span></div>
+</div>
+<div class="hero-ornament" aria-hidden="true"><div class="ornament-ring"><span>﷽</span><div>أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ</div><small>الرعد: ٢٨</small></div></div>
+</div>
+</section>
+<div class="shell main-layout">
+<div class="content-column">
+<section id="home-view">
+<div class="section-head"><div><span class="eyebrow">ابدأ يومك</span><h2>أذكارك اليومية</h2><p>أهم الأبواب في متناول يدك، من الصباح إلى المساء.</p></div></div>
+<div class="featured-grid">
+<button type="button" class="featured-card card-morning" data-open="morning"><span class="feature-illustration">☀</span><span class="feature-content"><span class="feature-eyebrow">بداية مباركة</span><strong>أذكار الصباح</strong><span>ابدأ يومك بالذكر والتوكل على الله.</span><em><b id="morning-total">—</b> ذكرًا <span>←</span></em></span></button>
+<button type="button" class="featured-card card-evening" data-open="evening"><span class="feature-illustration">☾</span><span class="feature-content"><span class="feature-eyebrow">سكينة وطمأنينة</span><strong>أذكار المساء</strong><span>اختم نهارك بذكر الله وشكره.</span><em><b id="evening-total">—</b> ذكرًا <span>←</span></em></span></button>
+</div>
+<div class="section-head second-head"><div><span class="eyebrow">تصفّح الأبواب</span><h2>أبواب حصن المسلم</h2><p>الأذكار مرتبة بحسب المناسبة، وتحتفظ كل صيغة بعنوان بابها الأصلي.</p></div><span class="minor-tag" id="chapter-count">١٣٣ بابًا</span></div>
+<div class="quick-search"><span aria-hidden="true">⌕</span><input type="search" id="global-search" aria-label="ابحث في جميع الأذكار" placeholder="ابحث عن دعاء أو كلمة من الذكر..." autocomplete="off"></div>
+<div class="browse-grid" id="category-grid"></div>
+<div class="section-head second-head"><div><span class="eyebrow">من هدي النبي ﷺ</span><h2>جوامع دعاء النبي ﷺ</h2><p>قسم مستقل يجمع خمسين دعاءً بمتونها وهوامشها.</p></div></div>
+<button class="jawami-highlight" data-open="jawami"><span class="jawami-symbol">✧</span><span><strong>جوامع الدعاء</strong><small>٥٠ دعاءً من الكتيّب الأصلي مع التوثيق</small></span><span class="highlight-arrow">←</span></button>
+</section>
+<section id="reader-view" hidden aria-label="قارئ الأذكار">
+<button type="button" class="back-btn" id="go-back">→ جميع الأقسام</button>
+<div class="reader-banner"><span class="eyebrow" id="reader-overline">أذكار من الكتاب والسنة</span><h2 id="reader-title">أذكار الصباح</h2><p id="reader-subtitle"></p><div class="reader-meter"><span id="progress-label"></span><div class="meter-track"><div id="meter-fill"></div></div></div></div>
+<div class="reader-tools"><div class="reader-search"><span>⌕</span><input id="reader-search" type="search" placeholder="بحث داخل هذا القسم..." aria-label="بحث داخل القسم"></div><div class="font-tools"><button id="font-decrease" type="button" aria-label="تصغير حجم الخط">أ−</button><button id="font-increase" type="button" aria-label="تكبير حجم الخط">أ+</button></div><label class="guidance-toggle"><input type="checkbox" id="guidance-toggle"> عرض الإرشادات</label></div>
+<div class="chapter-pills" id="chapter-pills" aria-label="أبواب هذا القسم"></div>
+<div class="reader-list" id="reader-list" aria-live="polite"></div>
+</section>
+</div>
+<aside class="sidebar" id="sidebar"><div class="sidebar-sticky"><div class="sidebar-header"><span>☷</span><b>أقسام الأذكار</b></div><div class="side-list" id="side-list"></div><div class="sidebar-quote">﴿ فَاذْكُرُونِي أَذْكُرْكُمْ ﴾<small>البقرة: ١٥٢</small></div></div></aside>
+</div>
+</main>
+<footer class="footer"><div class="shell footer-grid"><div><strong>۞ أذكاري</strong><p>موقع للقراءة والذكر، مُعدّ ليستفيد منه الجميع.</p></div><div><b>المراجع</b><p>حصن المسلم من أذكار الكتاب والسنة — سعيد بن علي بن وهف القحطاني.</p><p>«من جوامع دعاء النبي ﷺ» — المصدر المرفق للقسم المستقل.</p></div><div><b>الإعداد والتطوير</b><p>الأستاذ خليل البلوشي</p><a href="https://github.com/asellam/HisnElMuslim" target="_blank" rel="noopener noreferrer">مصدر البيانات النصية وترخيصها</a></div></div></footer>
+<div class="install-modal" id="install-help" hidden role="dialog" aria-modal="true" aria-label="طريقة تثبيت أذكاري"><div class="modal-content"><h2>تثبيت أذكاري</h2><p id="install-help-text"></p><button id="install-help-close" type="button">فهمت</button></div></div>
+<script src="./app-v4.js" defer></script><script src="./pwa-install.js" defer></script>
+</body>
+</html>
