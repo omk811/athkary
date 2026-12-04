@@ -11,3 +11,5 @@
 @media(max-width:530px){.brand{font-size:23px}.brand-symbol{width:39px;height:39px;font-size:25px}.install-button{font-size:12px;padding:8px 10px}.hero h1{font-size:35px}.hero-actions{gap:8px}.action-main,.action-ghost{padding:10px 15px;font-size:13px}.hero-stats{font-size:11px;gap:9px}.section-head h2{font-size:25px}.featured-grid{grid-template-columns:1fr}.featured-card{min-height:175px}.browse-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.browse-card{padding:14px 12px;min-height:140px}.browse-name{font-size:14px}.reader-banner{padding:22px 20px}.reader-banner h2{font-size:30px}.dua-card{padding:20px 17px}.dua-text{line-height:1.85}.dua-top{flex-wrap:wrap}.reader-search{flex-basis:100%}.font-tools{margin-left:auto}}
 @media(max-width:335px){.browse-grid{grid-template-columns:1fr}.install-button{font-size:11px}.hero h1{font-size:31px}}
 @media(prefers-reduced-motion:reduce){*,*:after,*:before{transition:none!important;scroll-behavior:auto!important}}
+
+.start-search{background:#1c5b43;color:#fff;border:0;border-radius:10px;padding:8px 21px;min-height:40px;font-weight:800;white-space:nowrap}.start-search:hover{background:#267650}
