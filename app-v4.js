@@ -11,7 +11,7 @@ const SECTIONS=[
 {id:'mosque',name:'المسجد والأذان',icon:'▣',hint:'الأذان والمسجد',range:[[11,14]]},
 {id:'hygiene',name:'الوضوء والطهارة',icon:'◈',hint:'الوضوء والخلاء',range:[[5,8]]},
 {id:'clothing',name:'اللباس',icon:'❁',hint:'لبس الثوب',range:[[1,4]]},
-{id:'home',name:'المنزل',icon:'⌂',hint:'الدخول والخروج',index:[9,10]},
+{id:'house',name:'المنزل',icon:'⌂',hint:'الدخول والخروج',index:[9,10]},
 {id:'hardships',name:'الهموم والشدائد',icon:'✦',hint:'الكرب والمخاوف',range:[[34,46]],index:[128]},
 {id:'health',name:'المرض والعافية',icon:'✚',hint:'الدعاء للمريض',index:[48,49,50,51,124,125,126]},
 {id:'bereavement',name:'الوفاة والتعزية',icon:'❦',hint:'المصيبة والدعاء',range:[[52,60]]},
