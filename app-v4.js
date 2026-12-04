@@ -169,10 +169,14 @@ async function begin(){
 document.querySelectorAll('[data-open]').forEach(button=>button.addEventListener('click',()=>go(button.dataset.open)));
 $('#go-back').addEventListener('click',()=>go('home'));
 $('#reader-search').addEventListener('input',e=>{filter=e.target.value;renderReader()});
-$('#global-search').addEventListener('input',e=>{
- const query=e.target.value.trim();
- if(query.length>=2){filter=query;chapterFilter='all';history.replaceState(null,'','#search');openSection('search');filter=query;$('#reader-search').value=query;renderReader()}
-});
+function runGlobalSearch(){
+ const query=$('#global-search').value.trim();
+ if(!query)return;
+ filter=query;chapterFilter='all';history.replaceState(null,'','#search');
+ openSection('search');filter=query;$('#reader-search').value=query;renderReader();$('#reader-search').focus();
+}
+$('#start-search').addEventListener('click',runGlobalSearch);
+$('#global-search').addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();runGlobalSearch()}});
 $('#font-increase').addEventListener('click',()=>{fontScale=Math.min(1.55,+(fontScale+.1).toFixed(2));localStorage.setItem('athkary-v4-font',String(fontScale));renderReader()});
 $('#font-decrease').addEventListener('click',()=>{fontScale=Math.max(.8,+(fontScale-.1).toFixed(2));localStorage.setItem('athkary-v4-font',String(fontScale));renderReader()});
 $('#guidance-toggle').addEventListener('change',e=>{showGuidance=e.target.checked;renderReader()});
