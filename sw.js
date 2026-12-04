@@ -1,8 +1,8 @@
 'use strict';
-const CACHE_NAME = 'athkary-pwa-v1-20261119';
+const CACHE_NAME = 'athkary-pwa-v2-20261204';
 const ROOT = self.registration.scope;
 const CORE = [
-  './','./index.html','./styles-v3.css','./app-v3.js','./pwa-install.js',
+  './','./index.html','./styles-v4.css','./app-v4.js','./pwa-install.js',
   './data/hisn.json','./data/jawami.json',
   './manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png',
   './icons/icon-180.png','./icons/favicon.svg'
