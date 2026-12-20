@@ -1,8 +1,8 @@
 'use strict';
-const CACHE_NAME = 'athkary-pwa-v3-20261204-house-fix';
+const CACHE_NAME = 'athkary-pwa-v5-20261220-yasmin';
 const ROOT = self.registration.scope;
 const CORE = [
-  './','./index.html','./styles-v4.css','./app-v4.js','./pwa-install.js',
+  './','./index.html','./styles-v4.css','./styles-v5.css','./app-v4.js','./yasmin-v5.js','./pwa-install.js',
   './data/hisn.json','./data/jawami.json',
   './manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png',
   './icons/icon-180.png','./icons/favicon.svg'
